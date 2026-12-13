@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 720 378">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff3d7" />
+      <stop offset="1" stop-color="#ffe5b5" />
+    </linearGradient>
+    <linearGradient id="balance" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff6e3" />
+      <stop offset="1" stop-color="#ffedc3" />
+    </linearGradient>
+    <linearGradient id="coin" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ffdc76" />
+      <stop offset="1" stop-color="#ffab39" />
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#b3631c" opacity=".17" />
+    </pattern>
+    <filter id="shadow" x="-.25" y="-.25" width="1.5" height="1.7">
+      <feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#a25b19" flood-opacity=".16" />
+    </filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h720v378H0z" />
+  <path fill="url(#dots)" d="M0 0h720v378H0z" />
+  <circle cx="342" cy="187" r="153" fill="#fff7e8" opacity=".8" />
+  <circle cx="342" cy="187" r="169" fill="none" stroke="#e2a654" stroke-width="1.5" stroke-dasharray="3 7" />
+  <path fill="none" stroke="#d78d3c" stroke-width="2" stroke-dasharray="4 6" d="M137 236h92m262-97h81v73" />
+  <g fill="none" stroke="#c57a29" stroke-linecap="round" stroke-width="2.5">
+    <path d="M601 69v20m-10-10h20M156 81v14m-7-7h14M623 288v14m-7-7h14" />
+    <circle cx="107" cy="131" r="4" />
+    <circle cx="632" cy="150" r="5" />
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="218" y="50" width="285" height="278" rx="26" fill="#fff" />
+    <rect x="218.5" y="50.5" width="284" height="277" rx="25.5" fill="none" stroke="#e7cba3" />
+    <circle cx="253" cy="79" r="7" fill="#b75a16" />
+    <rect x="268" y="76" width="65" height="6" rx="3" fill="#22334c" />
+    <circle cx="471" cy="79" r="3" fill="#b75a16" />
+
+    <rect x="238" y="101" width="245" height="107" rx="17" fill="url(#balance)" />
+    <text x="256" y="129" fill="#865011" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.8">POINT BALANCE</text>
+    <text x="256" y="181" fill="#192c48" font-family="Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1">120<tspan dx="5" font-size="23" fill="#9d4710">P</tspan></text>
+    <circle cx="448" cy="158" r="18" fill="#ffdf93" />
+    <path d="M448 148v20m-10-10h20" stroke="#a04b0a" stroke-width="2.5" stroke-linecap="round" />
+
+    <rect x="238" y="222" width="245" height="39" rx="10" fill="#f5f7fa" />
+    <rect x="238" y="268" width="245" height="39" rx="10" fill="#f5f7fa" />
+    <circle cx="261" cy="241.5" r="11" fill="#dcefe6" />
+    <circle cx="261" cy="287.5" r="11" fill="#dcefe6" />
+    <path d="m257 241 3 3 5-5m-8 48 3 3 5-5" fill="none" stroke="#277556" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" />
+    <path d="M282 239h65m-65 46h49" fill="none" stroke="#8d9aab" stroke-linecap="round" stroke-width="5" />
+    <g fill="#277556" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="end">
+      <text x="468" y="246">+20P</text>
+      <text x="468" y="292">+10P</text>
+    </g>
+  </g>
+
+  <g transform="translate(128 215) rotate(-11)" filter="url(#shadow)">
+    <circle r="53" fill="#c16a17" />
+    <circle cy="-5" r="53" fill="url(#coin)" stroke="#fff2cf" stroke-width="2" />
+    <circle cy="-5" r="40" fill="none" stroke="#fff2c8" stroke-width="2" />
+    <text y="13" fill="#8e3e08" text-anchor="middle" font-family="Arial, sans-serif" font-size="49" font-weight="700">P</text>
+  </g>
+
+  <g transform="translate(517 195) rotate(8)" filter="url(#shadow)">
+    <rect width="105" height="89" rx="18" fill="#fff" stroke="#ebd5b7" />
+    <g transform="translate(27 20)" stroke="#9d4710" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 22h42v26H5z" fill="#ffdf91" />
+      <path d="M1 15h50v11H1z" fill="#ffedbc" />
+      <path d="M26 15v33m0-33C6 16 12 0 18 4c5 2 7 10 8 11Zm0 0C46 16 40 0 34 4c-5 2-7 10-8 11Z" fill="none" />
+    </g>
+  </g>
+</svg>

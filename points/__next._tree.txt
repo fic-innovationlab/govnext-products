@@ -1,0 +1,7 @@
+:HL["/govnext-products/_next/static/chunks/2msupfbft6r4n.css","style"]
+:HL["/govnext-products/_next/static/chunks/2kk6fm1c3jrfj.css","style"]
+:HC["/",""]
+:HL["/govnext-products/_next/static/chunks/18sia2ti4hrxl.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"points","h":96,"c":"$Q2"}]]
+0:{"b":"ayit-KQ_MOkGihZgnTkee","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
