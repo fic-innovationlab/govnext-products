@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://products.govnext.ficlab.jp/sitemap.xml
