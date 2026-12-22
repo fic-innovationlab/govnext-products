@@ -1,8 +1,8 @@
 :HL["/_next/static/chunks/2msupfbft6r4n.css","style"]
-:HL["/_next/static/chunks/1bpga_keqsfdq.css","style"]
+:HL["/_next/static/chunks/03xkarbc6-5lt.css","style"]
 :HC["/",""]
 :HL["/_next/static/chunks/36r6uav61-7li.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"municipal-ai-chatbot","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"guides","h":262240,"c":"$Q2"}]]
-0:{"b":"TUlAQxakt-LepCiE1NzHv","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"uajzz7YlYgTupdHNzqnkR","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
