@@ -5,4 +5,4 @@
 :HL["/_next/static/chunks/0d9jsuqk5j9r7.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"regional-economy","h":96,"c":"$Q2"}]]
-0:{"b":"uajzz7YlYgTupdHNzqnkR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"EbYpS-0sbtG9gdBg7DcS5","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

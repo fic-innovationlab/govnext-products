@@ -4,4 +4,4 @@
 :HL["/_next/static/chunks/36r6uav61-7li.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"election-concierge","h":96,"c":"$Q2"}]]
-0:{"b":"uajzz7YlYgTupdHNzqnkR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"EbYpS-0sbtG9gdBg7DcS5","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
